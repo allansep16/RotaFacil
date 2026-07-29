@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "RotaFácil",
+    "slug": "rota-facil",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1e3a5f"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1e3a5f"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
